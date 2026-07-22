@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <title>Para Karli 💌</title>
+  <link rel="stylesheet" href="estilo.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Dancing+Script&display=swap" rel="stylesheet">
+</head>
+<body onclick="crearCorazon(event)">
+
+  <!-- Fondos animados -->
+  <div class="kitty-container" id="kittyContainer"></div>
+  <div class="pooh-container" id="poohContainer"></div>
+
+  <!-- SOBRE -->
+  <div class="sobre" id="sobre">
+    <div class="solapa"></div>
+
+    <!-- Corazón decorativo -->
+    <div class="corazon">
+      <img src="https://cdn-icons-png.flaticon.com/512/833/833472.png" alt="corazon" />
+    </div>
+
+    <!-- Botón -->
+    <div class="contenido-sobre">
+      <button onclick="mostrarCarta()">💌 PRESIÓNAME</button>
+    </div>
+  </div>
+
+  <!-- CARTA -->
+  <div class="carta" id="carta">
+    <button class="cerrar" onclick="cerrarCarta()">✖ CERRAR</button>
+    <div class="contenido-carta scroll">
+      <p>
+        Karli preciosa, quizás esto no sea tan elaborado y hermoso como me gustaría hacerlo, solo es un pequeño detalle para ti.<br><br>
+        Sé que te mereces esto y mucho más, solo quería decirte que realmente estoy feliz de que hayas aparecido en mi vida y que ahora formes parte de mi día a día. Es algo que realmente no me esperaba y eso lo hace aún más importante.<br><br>
+        Nos conocimos hace un par de meses y no me imaginaba que llegariamos hasta todo lo que hemos logrado hasta ahora. Igual siempre la conexion entre nosotros existio y era tan fuerte que hasta terceras personas lo notaron<br><br>
+        Te voy conociendo mucho más Grecia y ya compartimos muchas cosas importantes. Quiero saber todo de ti y solo poder quedarme a tu lado, estar para ti en los momentos que te sientas sola, que sepas que para mí ya eres alguien muy importante.<br><br>
+        Te lo dije antes y reafirmo que realmente haría lo que sea por ti. He tratado de demostrarlo no solo con palabras, niña hermosa.<br><br>
+        Como ya te dije no te quiero dejar ir hermosa y este no será el último detalle que te haga del mismo estilo, serán muchos más.<br><br>
+        Te quiero mucho, preciosa, gracias por estar presente para mi en cualquier situacion mala que me ocurra y siempre contar con tua apoyo<br><br>
+        Eres una niña maravillosa que admiro mucho, por tu esfuerzo en el día a día. Todo te será recompensado de muchas formas. Yo solo quiero verte feliz y hacerte feliz todo el tiempo<br><br>
+        Te quiero, te quiero preciosa.
+      </p>
+      <p class="firma">De Adrian para la niña más hermosa del mundo 💖</p>
+    </div>
+  </div>
+
+  <!-- Corazones flotantes -->
+  <div id="corazones-container"></div>
+
+  <script src="script.js"></script>
+</body>
+</html>
